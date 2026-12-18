@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Kiekje</title>
+    <link>https://raw.githubusercontent.com/Dennis1584/Kiekje/main/appcast.xml</link>
+    <description>Updates voor Kiekje</description>
+    <language>nl</language>
+    <item>
+      <title>Kiekje 1.0</title>
+      <pubDate>Fri, 18 Dec 2026 14:53:02 +0100</pubDate>
+      <sparkle:version>1</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h2>Kiekje 1.0</h2>
+<ul>
+<li>Gebied, venster, heel scherm, vorig gebied en zelfontspanner</li>
+<li>Scrollend vastleggen tot één lang beeld</li>
+<li>Tekst en QR-codes herkennen</li>
+<li>Scherm opnemen als video of GIF</li>
+<li>Voorbeeld na elk kiekje, bewerken, achtergrond en vastpinnen</li>
+<li>Geschiedenis en bureaubladsymbolen verbergen</li>
+</ul>
+]]></description>
+      <enclosure url="https://raw.githubusercontent.com/Dennis1584/Kiekje/main/Kiekje-1.0.zip" length="2175432" type="application/octet-stream" sparkle:edSignature="grG9v0ZG6qAxrxWETJf/5x9KidFvKR416idWiqhr4PJUKqxON7OER6jQh8bAriRXhYmMCFTA7+IMK43dsr8HDw=="/>
+    </item>
+  </channel>
+</rss>
