@@ -6,22 +6,31 @@
     <description>Updates voor Kiekje</description>
     <language>nl</language>
     <item>
-      <title>Kiekje 1.0</title>
-      <pubDate>Fri, 18 Dec 2026 14:53:02 +0100</pubDate>
-      <sparkle:version>1</sparkle:version>
-      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <title>Kiekje 1.1</title>
+      <pubDate>Tue, 22 Dec 2026 12:42:12 +0100</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<h2>Kiekje 1.0</h2>
+      <description><![CDATA[<h2>Kiekje 1.1</h2>
+<p><b>Nieuw</b></p>
 <ul>
-<li>Gebied, venster, heel scherm, vorig gebied en zelfontspanner</li>
-<li>Scrollend vastleggen tot één lang beeld</li>
-<li>Tekst en QR-codes herkennen</li>
-<li>Scherm opnemen als video of GIF</li>
-<li>Voorbeeld na elk kiekje, bewerken, achtergrond en vastpinnen</li>
-<li>Geschiedenis en bureaubladsymbolen verbergen</li>
+<li>Opnames zoomen zacht in op je klikken (uit te zetten in de opnamebalk)</li>
+<li>Stuur een video vanaf het voorbeeld door naar Zoomer</li>
+<li>Automatisch scrollen bij scrollend vastleggen</li>
+<li>In- en uitzoomen in de editor (⌘+, ⌘−, ⌘0 of knijpen)</li>
+<li>Open een bestaande afbeelding of wat op je klembord staat</li>
+<li>De editor sluit na kopiëren, het voorbeeld sluit na slepen</li>
+<li>Werkt nu ook op Macs met een Intel-chip</li>
+</ul>
+<p><b>Verbeterd</b></p>
+<ul>
+<li>Esc werkt ook bij de opnamebalk, het aftellen en de zelfontspanner</li>
+<li>Duidelijke melding als bewaren of een sneltoets niet lukt</li>
+<li>Geen stukjes schuifbalk meer in lange beelden</li>
+<li>Kleuren van opnames kloppen in elke speler</li>
 </ul>
 ]]></description>
-      <enclosure url="https://raw.githubusercontent.com/Dennis1584/Kiekje/main/Kiekje-1.0.zip" length="2175432" type="application/octet-stream" sparkle:edSignature="grG9v0ZG6qAxrxWETJf/5x9KidFvKR416idWiqhr4PJUKqxON7OER6jQh8bAriRXhYmMCFTA7+IMK43dsr8HDw=="/>
+      <enclosure url="https://raw.githubusercontent.com/Dennis1584/Kiekje/main/Kiekje-1.1.zip" length="3383646" type="application/octet-stream" sparkle:edSignature="XmJZvAmcOfP0mVyNGbFWccqcX6sAlmVEGydlstNAyW+sOWST4o3KLl3YzkAuOQqEiBXcwFe45uRpi0AUn3dcDw=="/>
     </item>
   </channel>
 </rss>
